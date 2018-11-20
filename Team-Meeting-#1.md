@@ -1,6 +1,6 @@
-1. Expectations
-Might be nice to start with a short introduction of ourselves what we do, etc.
+# 1. Expectations
 
+Might be nice to start with a short introduction of ourselves what we do, etc.
 Straight from the roadmap:
 
 •	How do you think this experience will benefit you?
@@ -11,14 +11,16 @@ Straight from the roadmap:
 
 •	Can we count on you to complete your weekly check-ins?
 
-2. Project Scope
+# 2. Project Scope
+
 •	MVP functionalities
 
 •	Extra features
 
 •	Deadlines
 
-3. Project Management
+# 3. Project Management
+
 •	Tools (GitHub wiki, project board, etc)
 
 •	Git Strategy (master, develop, feature branch, hotfix branch)
@@ -29,7 +31,8 @@ Straight from the roadmap:
 
 •	Scrum
 
-4. Tech stack
+# 4. Tech stack
+
 •	Style guide (prettier, eslint)
 
 •	CSS (Preprocessors, Grid, etc.)
@@ -38,4 +41,4 @@ Straight from the roadmap:
 
 •	Back End
 
-5. Anything else?
+# 5. Anything else?
